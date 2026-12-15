@@ -1,0 +1,64 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\Users\nicho\Documents\LTspice\ClassProjectSerializer\link_energy.net
+Start Time: Mon Dec 14 18:08:24 2026
+Options:plotwinsize=0 reltol=1e-4
+
+.step cpad=1e-15
+solver = Normal
+Maximum thread count: 12
+tnom = 27
+temp = 27
+method = trap
+reltol = 0.0001
+Instance "MN1": Length shorter than recommended for a level 1 MOSFET.
+Instance "MN1": Width narrower than recommended for a level 1 MOSFET.
+Instance "MN2": Length shorter than recommended for a level 1 MOSFET.
+Instance "MN2": Width narrower than recommended for a level 1 MOSFET.
+Instance "MN3": Length shorter than recommended for a level 1 MOSFET.
+Instance "MN3": Width narrower than recommended for a level 1 MOSFET.
+Instance "MN4": Length shorter than recommended for a level 1 MOSFET.
+Instance "MN4": Width narrower than recommended for a level 1 MOSFET.
+Instance "MN5": Length shorter than recommended for a level 1 MOSFET.
+Instance "MN5": Width narrower than recommended for a level 1 MOSFET.
+Instance "MN6": Length shorter than recommended for a level 1 MOSFET.
+Instance "MN6": Width narrower than recommended for a level 1 MOSFET.
+Instance "MN7": Length shorter than recommended for a level 1 MOSFET.
+Instance "MN7": Width narrower than recommended for a level 1 MOSFET.
+Instance "MN8": Length shorter than recommended for a level 1 MOSFET.
+Instance "MN8": Width narrower than recommended for a level 1 MOSFET.
+Instance "MP1": Length shorter than recommended for a level 1 MOSFET.
+Instance "MP1": Width narrower than recommended for a level 1 MOSFET.
+Instance "MP2": Length shorter than recommended for a level 1 MOSFET.
+Instance "MP2": Width narrower than recommended for a level 1 MOSFET.
+Instance "MP3": Length shorter than recommended for a level 1 MOSFET.
+Instance "MP3": Width narrower than recommended for a level 1 MOSFET.
+Instance "MP4": Length shorter than recommended for a level 1 MOSFET.
+Instance "MP4": Width narrower than recommended for a level 1 MOSFET.
+Instance "MP5": Length shorter than recommended for a level 1 MOSFET.
+Instance "MP5": Width narrower than recommended for a level 1 MOSFET.
+Instance "MP6": Length shorter than recommended for a level 1 MOSFET.
+Instance "MP6": Width narrower than recommended for a level 1 MOSFET.
+Instance "MP7": Length shorter than recommended for a level 1 MOSFET.
+Instance "MP7": Width narrower than recommended for a level 1 MOSFET.
+Instance "MP8": Length shorter than recommended for a level 1 MOSFET.
+Instance "MP8": Width narrower than recommended for a level 1 MOSFET.
+Direct Newton iteration succeeded in finding operating point.
+
+.step cpad=5e-12
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 4.507 seconds.
+
+Files loaded:
+C:\Users\nicho\Documents\LTspice\ClassProjectSerializer\link_energy.net
+C:\Users\nicho\AppData\Local\LTspice\lib\cmp\standard.mos
+
+
+Measurement: etot
+  step	INTEG(-V(vdd)*I(VDD1))	FROM	TO
+     1	2.64263013924e-10	0	2.14e-06
+     2	4.68232650039e-10	0	2.14e-06
+
+Measurement: ebit
+  step	Etot/200
+     1	1.32131506962e-12
+     2	2.34116325019e-12

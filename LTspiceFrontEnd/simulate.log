@@ -1,0 +1,9 @@
+Time resolution is 1 ps
+Bytes checked        : 10000
+Serial bits checked  : 100000
+Longest run          : 5
+Running sum range    : -3 to 3
+K.28.5 commas found  : 20
+Errors               : 0
+PASS: all assertions
+$finish called at time : 1000111 ns : File "D:/Verilog/Vivado/ClassProjectSerializer/ClassProjectSerializer.srcs/sim_1/new/tb_final.v" Line 123

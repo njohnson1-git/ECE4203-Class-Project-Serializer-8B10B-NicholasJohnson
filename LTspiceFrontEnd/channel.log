@@ -1,0 +1,16 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\Users\nicho\Documents\LTspice\ClassProjectSerializer\channel.net
+Start Time: Mon Dec 14 17:17:55 2026
+Options:plotwinsize=0
+solver = Normal
+Maximum thread count: 12
+tnom = 27
+temp = 27
+method = trap
+.OP point found by inspection.
+.OP point found by inspection.
+Total elapsed time: 0.527 seconds.
+
+Files loaded:
+C:\Users\nicho\Documents\LTspice\ClassProjectSerializer\channel.net
+
